@@ -1,0 +1,64 @@
+.header{
+    width: 570px;
+    height: 140px;
+    background-image: linear-gradient(to bottom, #ff7e5f, #feb47b);
+    text-align: center;
+    padding:10px;
+}
+
+.form{
+    width: 570px;
+    height: 800px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns:
+        1fr 1fr;
+}
+
+
+.form input{
+    width: 250px;
+    height: 35px;
+    margin: 10px;
+}
+.form select{
+    width: 250px;
+    height: 35px;
+    margin: 10px;
+}
+
+#billing{
+    width: 530px;
+    height: 100px;
+    text-align: left;
+}
+
+.submit{
+    width: 530px;
+    height: 50px;
+    background-image: linear-gradient(to bottom, #ff7e5f, #feb47b);
+    font-size: 20px;
+    text-transform: uppercase;
+}
+.form, .submit{
+    font-family: Times New Roman, Times New Roman, serif;
+    font-weight: bold;
+}
+
+.form__name, .form__contacts, .form__email, .form__phone,.form__tax, .form__billing{
+    position: relative;
+    margin-top: 20px;
+
+}
+
+.label_name, .label_contacts, .label_email, .label_phone, .label_tax, .label_billing{
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    color: #888;
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+
